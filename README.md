@@ -1,4 +1,4 @@
-# 🌤️ Weather App
+# 🌤️ ぱっと見天気
 
 TypeScriptの学習用サンプルアプリケーションです。
 

@@ -4,13 +4,13 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>天気アプリ - Weather App</title>
+    <title>ぱっと見天気</title>
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
     <div id="app" class="container">
       <header class="header">
-        <h1>🌤️ 天気アプリ</h1>
+        <h1>🌤️ ぱっと見天気</h1>
         <p class="subtitle">Open-Meteo APIを使用しています</p>
       </header>
 
@@ -30,34 +30,8 @@
           <p id="coordinates" class="coordinates">--</p>
         </div>
 
-        <div class="current-weather">
-          <div class="temperature-section">
-            <span id="temperature" class="temperature">--</span>
-            <span class="unit">°C</span>
-          </div>
-          <div class="weather-description">
-            <p id="weatherDesc" class="description">--</p>
-            <p id="weatherCode" class="code">--</p>
-          </div>
-        </div>
-
-        <div class="weather-details">
-          <div class="detail-item">
-            <span class="label">体感気温</span>
-            <span id="apparentTemp" class="value">--°C</span>
-          </div>
-          <div class="detail-item">
-            <span class="label">湿度</span>
-            <span id="humidity" class="value">--%</span>
-          </div>
-          <div class="detail-item">
-            <span class="label">風速</span>
-            <span id="windSpeed" class="value">-- m/s</span>
-          </div>
-          <div class="detail-item">
-            <span class="label">気圧</span>
-            <span id="pressure" class="value">-- hPa</span>
-          </div>
+        <div id="dailyForecast" class="daily-forecast" aria-live="polite">
+          <p class="empty-state">都市名を入力して、3日分の天気を確認できます。</p>
         </div>
       </div>
 
